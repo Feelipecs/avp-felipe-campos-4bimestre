@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assistance des del dōm - Início</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-md">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Assistance des del dōm</a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link active" href="index.html">Início</a>
+          <a class="nav-link" href="orcamento.html">Orçamento</a>
+          <a class="nav-link" href="produtos.html">Produtos</a>
+          <a class="nav-link" href="pedidos.html">Pedidos</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+
+    <header class="hero mb-4">
+      <h1>Reparos e serviços, sem complicação.</h1>
+      <p>Solicite um orçamento e acompanhe seus serviços.</p>
+      <a class="btn btn-light" href="orcamento.html">
+        Solicitar orçamento
+      </a>
+    </header>
+
+    <div class="row g-4">
+
+      <section class="col-12 col-md-6">
+        <h2>Nossos serviços</h2>
+
+        <div class="card p-3 mb-3">
+          <h3 class="h5">Encanamento</h3>
+          <p>Reparos e manutenção hidráulica.</p>
+          <strong>R$ 150,00</strong>
+        </div>
+
+        <div class="card p-3 mb-3">
+          <h3 class="h5">Afiação</h3>
+          <p>Serviços de afiação de ferramentas.</p>
+          <strong>R$ 40,00</strong>
+        </div>
+
+        <div class="card p-3 mb-3">
+          <h3 class="h5">Reparos simples</h3>
+          <p>Pequenos reparos residenciais.</p>
+          <strong>R$ 80,00</strong>
+        </div>
+
+        <div class="card p-3 mb-3">
+          <h3 class="h5">Reparos complexos</h3>
+          <p>Serviços de manutenção mais completos.</p>
+          <strong>R$ 300,00</strong>
+        </div>
+      </section>
+
+      <section class="col-12 col-md-6">
+        <div class="card p-4">
+
+          <h2>Login demonstrativo</h2>
+
+          <form id="formulario">
+
+            <div class="mb-3">
+              <label for="nome" class="form-label">Nome:</label>
+              <input type="text" id="nome"
+                class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="idade" class="form-label">Idade:</label>
+              <input type="number" id="idade"
+                class="form-control" min="1" max="120" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email:</label>
+              <input type="email" id="email"
+                class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="telefone" class="form-label">Telefone:</label>
+              <input type="tel" id="telefone"
+                class="form-control" pattern="[0-9]{10,11}"
+                placeholder="Somente números com DDD" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+              Verificar
+            </button>
+
+          </form>
+
+          <p id="resultado" class="alert d-none mt-3" role="status"></p>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="text-center py-4">
+    Assistance des del dōm | Projeto escolar de desenvolvimento web
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
